@@ -220,7 +220,7 @@ export default function Landing() {
             href="https://tr.ee/BmW3-QuY1q"
             target="_blank"
             rel="noopener noreferrer"
-            className="times-italic text-center"
+            className="group relative block times-italic text-center"
           >
             <Image
               src={wideEyed}
@@ -230,7 +230,9 @@ export default function Landing() {
               sizes="(max-width: 1100px) 50vw, 550px"
               className="aspect-[4/5] w-full object-cover"
             />
-            Wide Eyed out now
+            <span className="absolute inset-x-0 bottom-0 bg-black/60 py-3 text-lg text-white group-hover:bg-black/80">
+              Wide Eyed out now — listen →
+            </span>
           </a>
         </div>
       </StyledDiv>
