@@ -231,7 +231,7 @@ export default function Landing() {
               className="aspect-[4/5] w-full object-cover"
             />
             <span className="absolute inset-x-0 bottom-0 bg-black/60 py-3 text-lg text-white group-hover:bg-black/80">
-              Wide Eyed out now — listen →
+              Wide Eyed out now →
             </span>
           </a>
         </div>
