@@ -33,6 +33,7 @@ import twentythree from '../../public/23.webp';
 import styled from '@emotion/styled';
 import Image from 'next/image';
 import hero from '../../public/hero.webp';
+import wideEyed from '../../public/wide-eyed.webp';
 
 const images = [
   sixteen,
@@ -206,14 +207,32 @@ export default function Landing() {
       </div>
 
       <StyledDiv>
-        <Image
-          src={hero}
-          alt="Kacie Jewel Hill"
-          priority
-          placeholder="blur"
-          sizes="(max-width: 768px) 100vw, 700px"
-          className="mx-auto h-auto max-h-[85vh] w-auto"
-        />
+        <div className="grid grid-cols-2 gap-4 px-4">
+          <Image
+            src={hero}
+            alt="Kacie Jewel Hill"
+            priority
+            placeholder="blur"
+            sizes="(max-width: 1100px) 50vw, 550px"
+            className="aspect-[4/5] w-full object-cover"
+          />
+          <a
+            href="https://tr.ee/BmW3-QuY1q"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="times-italic text-center"
+          >
+            <Image
+              src={wideEyed}
+              alt="Wide Eyed"
+              priority
+              placeholder="blur"
+              sizes="(max-width: 1100px) 50vw, 550px"
+              className="aspect-[4/5] w-full object-cover"
+            />
+            Wide Eyed out now
+          </a>
+        </div>
       </StyledDiv>
       {outNowVisible && (
         <div className="-mt-32 h-32 lg:sticky md:sticky bottom-1/2 flex justify-center ">
