@@ -36,8 +36,8 @@ import hero from '../../public/hero.webp';
 import wideEyed from '../../public/wide-eyed.webp';
 
 const images = [
-  sixteen,
   seventeen,
+  sixteen,
   eighteen,
   nineteen,
   twentyone,
