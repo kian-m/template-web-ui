@@ -46,7 +46,7 @@ export default function PageTopNavBar({
           Menu ▾
         </button>
         {open && (
-          <div className="absolute left-0 z-10 flex flex-col bg-white border border-neutral-300">
+          <div className="absolute left-0 z-10 flex flex-col bg-[#556b2f] border border-white">
             {menuItems
               .filter((item) => hasShows || item.label !== 'Shows')
               .map(({ label, type }) => (
@@ -56,7 +56,7 @@ export default function PageTopNavBar({
                     dispatch({ type });
                     setOpen(false);
                   }}
-                  className="px-4 py-2 text-left whitespace-nowrap opacity-75 hover:bg-neutral-200"
+                  className="px-4 py-2 text-left whitespace-nowrap opacity-75 hover:bg-white/20"
                 >
                   {label}
                 </button>
@@ -65,7 +65,7 @@ export default function PageTopNavBar({
         )}
       </div>
 
-      <h1 className="col-span-2 row-start-2 sm:col-span-1 sm:col-start-2 sm:row-start-1 justify-self-center text-center text-[clamp(1.875rem,4vw,3rem)] whitespace-nowrap">
+      <h1 className="title-font col-span-2 row-start-2 sm:col-span-1 sm:col-start-2 sm:row-start-1 justify-self-center text-center text-[clamp(1.875rem,4vw,3rem)] whitespace-nowrap">
         Kacie Jewel Hill
       </h1>
 

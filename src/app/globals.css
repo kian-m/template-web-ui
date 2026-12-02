@@ -1,20 +1,21 @@
 @import url('https://fonts.googleapis.com/css?family=Actor');
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 255, 255, 255;
-  --background-end-rgb: 255, 255, 255;
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 85, 107, 47;
+  --background-end-rgb: 85, 107, 47;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --foreground-rgb: 0, 0, 0;
-    --background-start-rgb: 255, 255, 255;
-    --background-end-rgb: 255, 255, 255;
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 85, 107, 47;
+    --background-end-rgb: 85, 107, 47;
   }
 }
 
@@ -67,6 +68,11 @@ body {
 .times-italic {
   font-family: 'Times New Roman', Times, serif;
   font-style: italic;
+}
+
+.title-font {
+  font-family: 'Jacquarda Bastarda 9', serif;
+  font-style: normal;
 }
 
 .times {

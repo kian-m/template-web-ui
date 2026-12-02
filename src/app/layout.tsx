@@ -6,6 +6,7 @@ const inter = Inter({ subsets: ['latin'] });
 export const metadata = {
   title: 'Kacie Jewel Hill',
   description: 'Kacie Jewel Hill',
+  openGraph: { images: '/og.jpg' },
 };
 
 export default function RootLayout({
@@ -16,13 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>{children}</body>
-      <meta property="og:image" content="/album-art.webp" />
-      <link
-        rel="icon"
-        sizes="16x16 32x32 64x64"
-        href="/album-art.webp"
-        type="image/png"
-      />
+      <link rel="icon" href="/icon.png" type="image/png" />
     </html>
   );
 }
