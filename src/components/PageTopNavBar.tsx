@@ -46,7 +46,7 @@ export default function PageTopNavBar({
           Menu ▾
         </button>
         {open && (
-          <div className="absolute left-0 z-10 flex flex-col bg-[#6da658] border border-white">
+          <div className="absolute left-0 z-10 flex flex-col bg-[#556b2f] border border-white">
             {menuItems
               .filter((item) => hasShows || item.label !== 'Shows')
               .map(({ label, type }) => (
