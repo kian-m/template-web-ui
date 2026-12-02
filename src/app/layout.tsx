@@ -17,12 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>{children}</body>
-      <link
-        rel="icon"
-        sizes="16x16 32x32 64x64"
-        href="/album-art.webp"
-        type="image/png"
-      />
+      <link rel="icon" href="/icon.png" type="image/png" />
     </html>
   );
 }
